@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Dash / maps
+*.map
+
+# Data (exclude large files)
+data/*.csv
+data/*.parquet
+data/*.arrow

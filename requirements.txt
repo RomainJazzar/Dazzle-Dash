@@ -1,0 +1,9 @@
+dash>=3.2.0
+plotly>=6.4.0
+polars>=1.35.1
+pandas
+numpy
+pyarrow
+Flask<3.2
+Werkzeug<3.2
+dash-bootstrap-components>=1.6.0
